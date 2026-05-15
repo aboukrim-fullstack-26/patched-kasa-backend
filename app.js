@@ -17,7 +17,7 @@ app.use(cors({
   origin: [
     'http://localhost:3000',    // Next.js dev
     'http://localhost:3001',    // Next.js alt port
-    'https://kasa.vercel.app',  // Production
+    'https://patched-kasa-backend.onrender.com',  // Production
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PATCH', 'DELETE', 'OPTIONS'],
