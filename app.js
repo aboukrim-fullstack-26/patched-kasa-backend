@@ -19,6 +19,7 @@ app.use(cors({
     'http://localhost:3001',
     'https://kasa.vercel.app',
     'https://kasa-vercel-omega.vercel.app',
+    'https://kasa-vercel-liejhcm2x-aboukrim-fullstack-26s-projects.vercel.app',
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PATCH', 'DELETE', 'OPTIONS'],
