@@ -18,7 +18,7 @@ app.use(cors({
     'http://localhost:3000',
     'http://localhost:3001',
     'https://kasa.vercel.app',
-    'https://patched-kasa-backend.onrender.com',
+    'https://kasa-vercel-omega.vercel.app',
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PATCH', 'DELETE', 'OPTIONS'],
