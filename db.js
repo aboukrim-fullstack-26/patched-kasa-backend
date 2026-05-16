@@ -4,6 +4,7 @@ const sqlite3 = require('sqlite3').verbose();
 const { promisify } = require('util');
 
 const DB_PATH = path.join(__dirname, 'data', 'kasa.sqlite3');
+console.log('🔍DB_PATH :',DB_PATH);
 const PROPS_JSON_PATH = path.join(__dirname, 'data', 'properties.json');
 
 function openDb() {
